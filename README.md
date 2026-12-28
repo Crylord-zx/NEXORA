@@ -15,7 +15,7 @@ Hindi audio, downloads up to 4K, a player built for phones, and no account to ma
 
 [**Download for Android**](https://github.com/Crylord-zx/NEXORA/releases/latest/download/nexora.apk) &nbsp;·&nbsp; [**Download for Android TV**](https://github.com/Crylord-zx/NEXORA/releases/latest/download/Nexora-TV.apk) &nbsp;·&nbsp; [**Website**](https://nexora-apk.vercel.app)
 
-<img src="website/assets/social-preview.png" alt="Nexora: movies, web series and anime for Android and Android TV" width="760">
+<img src="website/assets/showcase.jpg" alt="Nexora on phones: home, a title page, the player and the share card" width="860">
 
 </div>
 
@@ -25,9 +25,9 @@ Hindi audio, downloads up to 4K, a player built for phones, and no account to ma
 
 | | Phone app | TV app |
 |---|---|---|
-| **Latest version** | 1.4.0 (build 12) | 1.0.0 (build 9) |
+| **Latest version** | 1.5.0 (build 19) | 1.0.0 (build 9) |
 | **File** | `nexora.apk` | `Nexora-TV.apk` |
-| **Size** | about 5.4 MB | about 1.6 MB |
+| **Size** | about 5.5 MB | about 1.6 MB |
 | **Android** | 7.0 or newer | 7.0 or newer (Android TV, Google TV) |
 | **Price** | Free | Free |
 | **Account** | None | None |
@@ -37,29 +37,35 @@ Hindi audio, downloads up to 4K, a player built for phones, and no account to ma
 
 | App | Download | SHA-256 |
 |---|---|---|
-| Nexora for Android | [nexora.apk](https://github.com/Crylord-zx/NEXORA/releases/latest/download/nexora.apk) | `0eaade3f0fa1a6cd6b4bb5e7327ab7704eae15cc8e577a36fd9d8fa75f0763a0` |
+| Nexora for Android | [nexora.apk](https://github.com/Crylord-zx/NEXORA/releases/latest/download/nexora.apk) | `1db70d56347e8fb4ddbb81b5c958d6f1dca927471966467482deb224bdcff22d` |
 | Nexora for Android TV | [Nexora-TV.apk](https://github.com/Crylord-zx/NEXORA/releases/latest/download/Nexora-TV.apk) | `946d0813a7d6ec6fad771b01ff94809da8296d1c31d1053a4f82bee318f650c2` |
 
 Every release is on the [Releases page](https://github.com/Crylord-zx/NEXORA/releases). See [Verify your download](#verify-your-download) to check the file you got.
 
 ## Features
 
-- **One place for movies, web series and anime.** Home, Series, Anime, Downloads and My List, with Movies, TV Shows and Sports a tap away.
+- **One place for movies, web series and anime.** Home, Series, Anime, Downloads and My List, with Movies and TV Shows a tap away.
 - **Hindi audio** when a title has it, with other languages and the original track as options.
 - **Downloads.** Save a movie or an episode in 480p, 720p, 1080p or 4K (4K only when the title has it). Pause, resume, and watch offline from the Downloads tab.
 - **A player made for phones.** Picture-in-Picture, double-tap to seek 10 seconds, swipes for volume, brightness and position, pinch to zoom, playback speed, audio and subtitle tracks, resume where you stopped, next episode.
 - **4K when you ask for it.** A separate 4K button next to Play. If a title has no 4K file, Nexora says so and offers 1080p.
 - **Android TV and Google TV app.** Made for the remote, with its own navigation sounds and picture modes.
-- **Season picker, My List, Continue Watching, Surprise me.**
+- **Watch Party.** Watch together from different phones with chat and hold to talk; the host picks what plays and who can join.
+- **Share a title.** A card with the poster and the Nexora name, for WhatsApp, Instagram and other apps.
+- **Season picker, My List, Continue Watching, Mood, Pick for me and Couple Mix.**
 - **No sign-up, no ads of its own.** Pop-ups and redirects from third-party players are blocked.
 - **Updates inside the app.** The app tells you when a new version is out.
 
 ## Screenshots
 
 <p align="center">
-  <img src="website/assets/home.jpg" alt="Nexora home screen on a phone" width="230">
+  <img src="website/assets/home.jpg" alt="Nexora: Home" width="200">
   &nbsp;
-  <img src="website/assets/player.jpg" alt="Nexora player on a phone" width="230">
+  <img src="website/assets/title.jpg" alt="Nexora: A series page" width="200">
+  &nbsp;
+  <img src="website/assets/share.jpg" alt="Nexora: Sharing a title as a card" width="200">
+  &nbsp;
+  <img src="website/assets/profile.jpg" alt="Nexora: Profile" width="200">
 </p>
 <p align="center">
   <img src="website/assets/tv-home.jpg" alt="Nexora home screen on Android TV" width="480">
@@ -125,7 +131,7 @@ Nexora has no ads of its own. Videos come from third-party players, and some of 
 Not yet. Nexora is for Android.
 
 ### What does Nexora collect?
-An anonymous device count, the app version, the country and what is played, so we know what people use. No names, no accounts, and no saved IP addresses.
+An anonymous device count, the app version, the country and what is played, so we know what people use. No names, no accounts, and no saved IP addresses. In a Watch Party, your name, picture, chat and voice clips are passed to the others in your room.
 
 ### How do I know the APK is genuine?
 Compare its SHA-256 with the table above and check its signing certificate. See below.
