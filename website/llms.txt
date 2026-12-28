@@ -5,11 +5,13 @@
 Key facts:
 - Platforms: Android phone and tablet (Android 7.0 or newer), Android TV and Google TV (Android 7.0 or newer). Not available for iPhone.
 - Price: free. No subscription, no account.
-- Latest phone app: version 1.4.0 (build 12), about 5.4 MB, file nexora.apk.
+- Latest phone app: version 1.5.0 (build 19), about 5.5 MB, file nexora.apk.
 - Latest TV app: version 1.0.0 (build 9), about 1.6 MB, file Nexora-TV.apk.
 - Offline downloads (480p, 720p, 1080p, 4K when a title has it): phone app only. The TV app streams only.
 - Hindi audio: when a title has it; other languages and the original track are offered.
 - Player: Picture-in-Picture, double-tap seek, swipe controls, pinch zoom, playback speed, audio and subtitle tracks, resume, next episode.
+- Watch Party (phone): watch together with chat and hold to talk.
+- Share: a picture card of a title for WhatsApp, Instagram and other apps.
 - Updates: inside the app (phone: update notice on open; TV: Profile, Check for updates).
 - Nexora does not host any video. Title information comes from TMDB. Videos are played from third-party players and files found on the internet.
 
