@@ -37,7 +37,7 @@ Hindi audio, downloads up to 4K, a player built for phones, and no account to ma
 
 | App | Download | SHA-256 |
 |---|---|---|
-| Nexora for Android | [nexora.apk](https://github.com/Crylord-zx/NEXORA/releases/latest/download/nexora.apk) | `1db70d56347e8fb4ddbb81b5c958d6f1dca927471966467482deb224bdcff22d` |
+| Nexora for Android | [nexora.apk](https://github.com/Crylord-zx/NEXORA/releases/latest/download/nexora.apk) | `713fc51af823fef5869834288e489f24944c67f851e1cdb2437ecb1ca31a7413` |
 | Nexora for Android TV | [Nexora-TV.apk](https://github.com/Crylord-zx/NEXORA/releases/latest/download/Nexora-TV.apk) | `946d0813a7d6ec6fad771b01ff94809da8296d1c31d1053a4f82bee318f650c2` |
 
 Every release is on the [Releases page](https://github.com/Crylord-zx/NEXORA/releases). See [Verify your download](#verify-your-download) to check the file you got.
